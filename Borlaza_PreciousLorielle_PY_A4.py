@@ -1,4 +1,5 @@
 while True:
+print("Welcome to the Feature Menu!")
     print("\nStudent Record Menu")
     print("1 - Add Student Record")
     print("2 - View Saved Records")
